@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T07:30:38",
+  "updated_at": "2026-11-26T07:18:47",
   "total": 11,
   "jobs": [
     {
@@ -143,17 +143,17 @@
       "status": "active"
     },
     {
-      "title": "百万英才汇南粤",
-      "hospital": "东莞市松山湖社区卫生服务中心2026年招聘纳入岗位 ...",
-      "url": "https://dghb.dg.gov.cn/gkmlpt/content/4/4538/post_4538576.html",
-      "category": "社区医师",
-      "city": "东莞",
+      "title": "关于2026年广州市海珠区教育系统公开招聘编制财务人员和校医资格 ...",
+      "hospital": "",
+      "url": "https://www.haizhu.gov.cn/hzdt/tzgg/zpxx/content/post_10882652.html",
+      "category": "校医",
+      "city": "广州",
       "reliability": "官方",
       "has_bianzhi": false,
       "publish_date": null,
       "deadline": null,
-      "source": "tavily:松山湖 社区卫生服务中心 招聘 编制外人员 公告",
-      "description": "决定招聘4名纳入岗位管理的编制外人员。 … 专业技能水平及语言表达能力… 本次招聘纳入岗位管理的编制外人员… 咨询电话：23076101；",
+      "source": "tavily:中小学 校医 招聘 2026 编制",
+      "description": "关于2026年广州市海珠区教育系统公开招聘编制财务人员和校医资格复审工作安排的通知 ... 资格复审对象是在同一岗位笔试成绩合格的报考人员中，以笔试成绩由",
       "status": "active"
     }
   ]
