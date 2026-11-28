@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-27T07:15:41",
-  "total": 12,
+  "updated_at": "2026-11-28T06:48:36",
+  "total": 13,
   "jobs": [
     {
       "title": "【区卫健局】关于公布广州市从化区卫生健康局所属事业单位2026年第二次公开招聘事业编制工作...",
@@ -168,6 +168,20 @@
       "deadline": null,
       "source": "tavily:中小学 校医 招聘 2026 编制",
       "description": "关于2026年广州市海珠区教育系统公开招聘编制财务人员和校医资格复审工作安排的通知 ... 资格复审对象是在同一岗位笔试成绩合格的报考人员中，以笔试成绩由",
+      "status": "active"
+    },
+    {
+      "title": "[广州]广东省中医院",
+      "hospital": "应届生求职网",
+      "url": "https://www.yingjiesheng.com/job-008-018-929.html",
+      "category": "体检科",
+      "city": "广州",
+      "reliability": "第三方",
+      "has_bianzhi": false,
+      "publish_date": null,
+      "deadline": null,
+      "source": "tavily:体检科医师 招聘 2026",
+      "description": "一、招聘岗位 体检科医生（眼科）：本科及以上学历学位，临床医学、中医学、中西医结合临床等相关专业，取得医师资格证书。 · 二、招聘条件 · 三、岗位用工",
       "status": "active"
     }
   ]
