@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T04:59:56",
-  "total": 25,
+  "updated_at": "2026-12-27T04:47:47",
+  "total": 26,
   "jobs": [
     {
       "title": "广东省退役军人事务厅直属事业单位2026年公开招聘工作人员公告",
@@ -350,6 +350,20 @@
       "deadline": null,
       "source": "tavily:体检科医师 招聘 2026",
       "description": "一、招聘岗位 体检科医生（眼科）：本科及以上学历学位，临床医学、中医学、中西医结合临床等相关专业，取得医师资格证书。 · 二、招聘条件 · 三、岗位用工",
+      "status": "active"
+    },
+    {
+      "title": "东莞市松山湖社区卫生服务中心2023年招聘纳入岗位管理的编制外 ...",
+      "hospital": "",
+      "url": "http://dghb.dg.gov.cn/gkmlpt/content/4/4039/post_4039818.html",
+      "category": "社区医师",
+      "city": "东莞",
+      "reliability": "官方",
+      "has_bianzhi": false,
+      "publish_date": null,
+      "deadline": null,
+      "source": "tavily:松山湖 社区卫生服务中心 招聘 编制外人员 公告",
+      "description": "东莞市松山湖社区卫生服务中心2023年招聘纳入岗位管理的编制外人员公告 · 1、笔试、实操. 时间、地点另行通知。 · 2、面试. 面试当天考生携带身份证参加面试",
       "status": "active"
     }
   ]
